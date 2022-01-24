@@ -284,7 +284,7 @@ PRODUCT_DEFAULT_PROPERTY_OVERRIDES += \
 PRODUCT_PACKAGES += \
     charger_res_images
 
-$(call inherit-product-if-exists, hardware/samsung_slsi/exynos5/exynos5.mk)
-$(call inherit-product-if-exists, vendor/samsung/manta/manta-vendor.mk)
+$(call inherit-product, hardware/samsung_slsi/exynos5/exynos5.mk)
+$(call inherit-product, vendor/samsung/manta/manta-vendor.mk)
 
 $(call inherit-product-if-exists, hardware/broadcom/wlan/bcmdhd/firmware/bcm4324/device-bcm.mk)
