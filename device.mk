@@ -240,6 +240,9 @@ PRODUCT_PROPERTY_OVERRIDES += \
     dalvik.vm.heapgrowthlimit=128m \
     dalvik.vm.heapsize=256m
 
+# Include GO config
+$(call inherit-product, device/samsung/manta/go_defaults_common.mk)
+
 # Enable AAC 5.1 output
 PRODUCT_PROPERTY_OVERRIDES += \
     media.aac_51_output_enabled=true
