@@ -9,6 +9,11 @@ on init
 
     setprop ro.radio.noril yes
 
+    # ZRAM config
+    write /sys/block/zram0/disksize 268435456
+    write /proc/sys/vm/swappiness 40
+    write /proc/sys/vm/page-cluster 0
+
     # KSM
     write /sys/kernel/mm/ksm/pages_to_scan 100
     write /sys/kernel/mm/ksm/sleep_millisecs 500
@@ -24,7 +29,8 @@ on init
 
 on post-fs
     # Turn on swap
-    # swapon_all /fstab.manta
+    exec u:r:init:s0 -- /system/bin/mkswap /dev/block/zram0
+    exec u:r:init:s0 -- /system/bin/swapon /dev/block/zram0
 
     # Allow writing to the kernel trace log.
     chmod 0222 /sys/kernel/debug/tracing/trace_marker
