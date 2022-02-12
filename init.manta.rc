@@ -148,4 +148,4 @@ on property:ro.debuggable=1
 
 # set medium profile for LOW_MEMORY_KILLER
 on property:dev.bootcomplete=1
-    write /sys/module/lowmemorykiller/parameters/minfree 8415,11220,14025,16830,19635,25245
+    write /sys/module/lowmemorykiller/parameters/minfree 2805,5610,8415,11220,14025,16830
