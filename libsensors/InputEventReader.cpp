@@ -18,6 +18,7 @@
 #include <errno.h>
 #include <unistd.h>
 #include <poll.h>
+#include <sys/uio.h>
 
 #include <sys/cdefs.h>
 #include <sys/types.h>
@@ -71,7 +72,7 @@ ssize_t InputEventCircularReader::fill(int fd)
             iov[1].iov_len = numSecond * sizeof(iio_event_data);
         }
 
-        const ssize_t nread = read(fd, iov, iovcnt);
+        const ssize_t nread = readv(fd, iov, iovcnt);
         if (nread < 0 || nread % sizeof(iio_event_data)) {
             // we got a partial event!!
             return nread < 0 ? -errno : -EINVAL;
