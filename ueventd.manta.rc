@@ -2,7 +2,7 @@
 /dev/ump                  0666   system     system
 /dev/ion                  0666   system     system
 /dev/video6               0660   media      drmrpc
-/dev/video7               0660   media      media
+/dev/video7               0660   media      drmrpc
 
 # touchscreen power control
 /sys/devices/platform/s3c2440-i2c.3/i2c-3/3-004a/input/input*   enabled    0660   system     system
@@ -108,4 +108,4 @@
 /dev/s5p-smem             0660   drm        drmrpc
 
 # G2D
-/dev/fimg2d               0660   media      media
+/dev/fimg2d               0660   media      drmrpc
