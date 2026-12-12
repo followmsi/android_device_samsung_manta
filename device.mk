@@ -96,7 +96,7 @@ PRODUCT_COPY_FILES += \
     device/samsung/manta/gps/gps.conf:$(TARGET_COPY_OUT_SYSTEM)/etc/gps.conf \
     device/samsung/manta/gps/gpsd:$(TARGET_COPY_OUT_VENDOR)/bin/gpsd \
     device/samsung/manta/gps/gps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gps.xml \
-    device/samsung/manta/gps/gps.manta.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/gps.manta.so
+    device/samsung/manta/gps/gps.manta.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/gps.manta.vendor.so
 
 # NFC packages
 #PRODUCT_PACKAGES += \
@@ -121,7 +121,8 @@ PRODUCT_PACKAGES += \
 
 # GNSS HAL
 PRODUCT_PACKAGES += \
-    android.hardware.gnss@1.0-impl
+    android.hardware.gnss@1.0-impl \
+    gps.manta
 
 PRODUCT_PACKAGES += \
     android.hardware.health@1.0-impl
