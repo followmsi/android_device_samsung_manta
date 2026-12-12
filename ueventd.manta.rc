@@ -63,8 +63,8 @@
 
 # gscalers
 /dev/video23              0660   media      graphics
-/dev/video26              0660   media      graphics
-/dev/video29              0660   media      graphics
+/dev/video26              0660   media      camera
+/dev/video29              0660   media      camera
 /dev/video32              0660   media      graphics
 
 /dev/video24              0660   media      graphics
@@ -78,11 +78,11 @@
 /dev/media1               0660   system     system
 
 # camera
-/dev/video40              0660   media      media
-/dev/video41              0660   media      media
-/dev/video42              0660   media      media
-/dev/video43              0660   media      media
-/dev/video44              0660   media      media
+/dev/video40              0660   media      camera
+/dev/video41              0660   media      camera
+/dev/video42              0660   media      camera
+/dev/video43              0660   media      camera
+/dev/video44              0660   media      camera
 /dev/media2               0660   media      media
 
 # mixer
@@ -98,7 +98,7 @@
 /dev/bcm2079x             0660   nfc        nfc
 
 #JPEG
-/dev/video12              0660   media      media
+/dev/video12              0660   media      camera
 
 # mobicore DRM
 /dev/mobicore             0600   drmrpc     drmrpc
